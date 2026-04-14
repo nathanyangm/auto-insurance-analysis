@@ -1,0 +1,30 @@
+---
+title: "assignment_2"
+output: html_document
+---
+
+
+```{r}
+library(tidyverse)
+library(stargazer)
+```
+
+
+## 1. Data Exploration
+
+In this section I will explore the insurance training data set, which contains 8000 records of car crashes, and discuss any interesting insights I find.
+
+```{r load data}
+training_data <- read_csv("./assignments/assignment_2/insurance-training-data2-2.csv")
+head(training_data)
+View(training_data)
+```
+
+### Dataset overview
+
+```{r}
+
+```
+
+
+
